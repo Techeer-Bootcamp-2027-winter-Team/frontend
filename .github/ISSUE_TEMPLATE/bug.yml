@@ -1,0 +1,22 @@
+name: 버그 신고
+description: 재현 방법과 기대한 동작을 기록합니다.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      description: 화면과 사용자 동작을 기준으로 재현에 필요한 조건과 순서를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 결과
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 결과
+    validations:
+      required: true

@@ -1,0 +1,20 @@
+name: 작업 요청
+description: 구현할 기능이나 개선할 동작을 정리합니다.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 무엇을 왜 바꾸나요?
+      description: 현재의 불편과 원하는 결과를 적어 주세요.
+      placeholder: 예) 로그인 실패 시 입력한 이메일을 유지한다
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      description: "완료 조건을 한 줄에 하나씩 `- [ ]`로 적어 주세요."
+      value: |
+        - [ ]
+    validations:
+      required: true
